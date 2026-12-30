@@ -1,0 +1,2 @@
+com.xilinx.ide.projectExplorer.filterActivation=\:org.eclipse.rse.project.filters.RemoteSystemsProjects\:com.xilinx.sdx.vivado.hideRTLKernelVivadoProjectDir\:
+eclipse.preferences.version=1

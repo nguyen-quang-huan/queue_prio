@@ -1,0 +1,9 @@
+# ============================================================================
+# Minimal .gitignore (keep all Vivado / Vitis / XSim project folders intact)
+# ============================================================================
+/.Xil/
+vivado_proj/.Xil/Vivado-*/
+slides/
+hs_err_pid*
+.DS_Store
+Thumbs.db

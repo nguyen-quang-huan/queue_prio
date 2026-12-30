@@ -1,0 +1,8 @@
+0.7
+2020.2
+Oct 14 2022
+05:20:55
+e:/queue_prio/ip_repo/queue_prio_ip_1.0/hdl/queue_prio_core.v,1797260201,verilog,,e:/queue_prio/ip_repo/queue_prio_ip_1.0/hdl/queue_prio_ip_S00_AXI.v,,queue_prio_core,,,,,,,,
+e:/queue_prio/ip_repo/queue_prio_ip_1.0/hdl/queue_prio_ip.v,1797260201,verilog,,,,queue_prio_ip,,,,,,,,
+e:/queue_prio/ip_repo/queue_prio_ip_1.0/hdl/queue_prio_ip_S00_AXI.v,1797260201,verilog,,e:/queue_prio/ip_repo/queue_prio_ip_1.0/hdl/queue_prio_ip.v,,queue_prio_ip_S00_AXI,,,,,,,,
+e:/queue_prio/sim/tb_queue_prio_ip.sv,1797260342,systemVerilog,,,,tb_queue_prio_ip,,,,,,,,

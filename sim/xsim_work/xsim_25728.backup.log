@@ -1,0 +1,48 @@
+#-----------------------------------------------------------
+# xsim v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Fri Dec 18 18:29:28 2026
+# Process ID: 25728
+# Current directory: E:/queue_prio/sim/xsim_work
+# Command line: xsim.exe -mode tcl -source {xsim.dir/tb_queue_prio_ip_sim/xsim_script.tcl}
+# Log file: E:/queue_prio/sim/xsim_work/xsim.log
+# Journal file: E:/queue_prio/sim/xsim_work\xsim.jou
+# Running On: LeeMinHuan, OS: Windows, CPU Frequency: 3194 MHz, CPU Physical cores: 16, Host memory: 17024 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_queue_prio_ip_sim/xsim_script.tcl
+# xsim {tb_queue_prio_ip_sim} -autoloadwcfg -tclbatch {dump_vcd.tcl}
+Time resolution is 1 ps
+source dump_vcd.tcl
+## open_vcd queue_prio_wave.vcd
+## log_vcd /tb_queue_prio_ip/aclk
+## log_vcd /tb_queue_prio_ip/aresetn
+## log_vcd /tb_queue_prio_ip/s_axi_awaddr
+## log_vcd /tb_queue_prio_ip/s_axi_wdata
+## log_vcd /tb_queue_prio_ip/s_axi_wvalid
+## log_vcd /tb_queue_prio_ip/led_count
+## log_vcd /tb_queue_prio_ip/led_status_rgb
+## log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/cmd_push
+## log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/cmd_pop
+## log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/cmd_clear
+## log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/count
+## log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/empty
+## log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/full
+## log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/err_overflow
+## log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/err_underflow
+## log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/peek_key
+## log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/pop_key
+## log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/pop_valid
+## log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/valid_mask
+## run 10000ns
+====================================================================
+  Starting Comprehensive Verification of queue_prio_ip (8-Entry Min-PQ)
+====================================================================
+[TEST 1] Reset state, IP_ID, LEDs & Empty Underflow...
+[TEST 2] 8-item unsorted Push, Peek, Overflow reject & sorted Pop...
+[TEST 3] FIFO tie-breaking stability on duplicate keys...
+[TEST 4] PUSH_AUTO_KEY single-write path & CLEAR...
+[TEST 5] Signed 32-bit comparison mode...
+## close_vcd
+## quit
+INFO: [Common 17-206] Exiting xsim at Fri Dec 18 18:29:30 2026...

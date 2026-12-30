@@ -1,0 +1,7 @@
+Running: xsim.dir/queue_prio_ip_tb_behav/xsimk.exe -simmode gui -wdb queue_prio_ip_tb_behav.wdb -simrunnum 0 -socket 62786
+Design successfully loaded
+Design Loading Memory Usage: 10232 KB (Peak: 10232 KB)
+Design Loading CPU Usage: 0 ms
+Simulation completed
+Simulation Memory Usage: 25392 KB (Peak: 25392 KB)
+Simulation CPU Usage: 281 ms

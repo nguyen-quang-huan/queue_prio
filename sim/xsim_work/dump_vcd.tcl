@@ -1,0 +1,23 @@
+open_vcd queue_prio_wave.vcd
+log_vcd /tb_queue_prio_ip/aclk
+log_vcd /tb_queue_prio_ip/aresetn
+log_vcd /tb_queue_prio_ip/s_axi_awaddr
+log_vcd /tb_queue_prio_ip/s_axi_wdata
+log_vcd /tb_queue_prio_ip/s_axi_wvalid
+log_vcd /tb_queue_prio_ip/led_count
+log_vcd /tb_queue_prio_ip/led_status_rgb
+log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/cmd_push
+log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/cmd_pop
+log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/cmd_clear
+log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/count
+log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/empty
+log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/full
+log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/err_overflow
+log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/err_underflow
+log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/peek_key
+log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/pop_key
+log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/pop_valid
+log_vcd /tb_queue_prio_ip/dut/queue_prio_ip_S00_AXI_inst/u_queue_prio_core/valid_mask
+run 10000ns
+close_vcd
+quit

@@ -1,0 +1,18 @@
+timestamp=[2026-12-14 22:18:04], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.364, duration_ms=364, data={}
+timestamp=[2026-12-14 22:18:11], mode=APP_CREATION, duration=0:00:01.684, duration_ms=1684, data={name=queue_prio_app, project_type=sdk, os=standalone, processor=microblaze_0, runtime=C/C++, platform=queue_prio_plat, application_type=application}
+timestamp=[2026-12-14 22:18:12], mode=BUILD, duration=0:00:00.881, duration_ms=881, data={name=queue_prio_app, configuration=Debug, clean_build=false}
+timestamp=[2026-12-15 15:01:21], mode=WORKBENCH_START, duration=0:00:06.546, duration_ms=6546, data={}
+timestamp=[2026-12-15 15:01:22], mode=WORKBENCH_UI_INIT, duration=0:00:00.274, duration_ms=274, data={editors_count=0, platform_editors_count=0, projects_count=2, platform_projects_count=0, active_platform_editor=false, projects=queue_prio_app,queue_prio_app_system}
+timestamp=[2026-12-15 15:01:23], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.553, duration_ms=553, data={}
+timestamp=[2026-12-15 15:01:35], mode=BUILD, duration=0:00:00.460, duration_ms=460, data={name=queue_prio_app, configuration=Debug, clean_build=false}
+timestamp=[2026-12-15 15:01:36], mode=BUILD, duration=0:00:00.130, duration_ms=130, data={name=queue_prio_app_system, configuration=Debug, clean_build=false}
+timestamp=[2026-12-15 15:20:55], mode=PLATFORM_GENERATION, duration=0:00:04.737, duration_ms=4737, data={name=queue_prio_plat}
+timestamp=[2026-12-15 15:24:46], mode=BUILD, duration=0:00:01.812, duration_ms=1812, data={name=queue_prio_app, configuration=Debug, clean_build=false}
+timestamp=[2026-12-15 15:24:47], mode=BUILD, duration=0:00:00.115, duration_ms=115, data={name=queue_prio_app_system, configuration=Debug, clean_build=false}
+timestamp=[2026-12-15 15:31:11], mode=BUILD, duration=0:00:00.744, duration_ms=744, data={name=queue_prio_app, configuration=Debug, clean_build=false}
+timestamp=[2026-12-15 15:31:11], mode=BUILD, duration=0:00:00.111, duration_ms=111, data={name=queue_prio_app_system, configuration=Debug, clean_build=false}
+timestamp=[2026-12-15 15:31:27], mode=BUILD, duration=0:00:00.110, duration_ms=110, data={name=queue_prio_app, configuration=Debug, clean_build=false}
+timestamp=[2026-12-15 15:31:27], mode=BUILD, duration=0:00:00.111, duration_ms=111, data={name=queue_prio_app_system, configuration=Debug, clean_build=false}
+timestamp=[2026-12-15 15:51:21], mode=WORKBENCH_START, duration=0:00:05.199, duration_ms=5199, data={}
+timestamp=[2026-12-15 15:51:21], mode=WORKBENCH_UI_INIT, duration=0:00:00.395, duration_ms=395, data={editors_count=1, platform_editors_count=0, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=RemoteSystemsTempFiles,queue_prio_app,queue_prio_app_system,queue_prio_plat}
+timestamp=[2026-12-15 15:51:22], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.355, duration_ms=355, data={}

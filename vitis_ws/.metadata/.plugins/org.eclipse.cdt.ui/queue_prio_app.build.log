@@ -1,0 +1,6 @@
+15:31:27 **** Incremental Build of configuration Debug for project queue_prio_app ****
+make all 
+make: Nothing to be done for 'all'.
+
+15:31:27 Build Finished (took 105ms)
+
